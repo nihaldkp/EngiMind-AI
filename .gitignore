@@ -1,0 +1,45 @@
+# Secrets and local environment configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# Python caches and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local databases, profiles, and uploaded study materials
+data/
+*.db
+*.sqlite*
+*.db-journal
+*.sqlite-journal
+study_materials/
+uploads/
+
+# Temporary files and logs
+*.log
+*.tmp
+*.temp
+*.bak
+tmp/
+temp/
+Thumbs.db
+.DS_Store
